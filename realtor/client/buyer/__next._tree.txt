@@ -1,0 +1,6 @@
+:HL["/realtor/_next/static/chunks/0oy3h32a1rh23.css","style"]
+:HL["/realtor/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"buyer","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"client","h":96,"c":"$Q2"}]]
+0:{"b":"iatkv5lYMQdh7o1qnFFOm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

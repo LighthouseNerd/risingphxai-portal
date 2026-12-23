@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#111B33"/>
+  <rect x="8" y="8" width="48" height="48" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="32" y="34" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">JMG</text>
+  <text x="32" y="46" text-anchor="middle" fill="#C5CDD8" font-family="Arial, sans-serif" font-size="5">JASON MITCHELL GROUP</text>
+</svg>
